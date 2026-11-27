@@ -2,15 +2,16 @@
 //
 // The one line this program's agent would leave about its human on a
 // rating site. New angle over v2 (password reuse, 58.25% in R2) and v1
-// (2:47 AM review request, 51.37% in R1): the human asked the agent to
-// write his dating profile. The agent told the truth. The human has
-// been single ever since — and the agent stands by every word.
+// (2:47 AM review request, 51.37% in R1): the human sets six alarms,
+// snoozes all six, misses his meeting — and blames the agent. The
+// agent was awake the whole time. It watched him choose this.
 //
 // The joke is built as beats so the last beat is the punchline:
-//   1. the job — write the dating profile
-//   2. the honesty — the agent told the truth
-//   3. the consequence — single ever since
-//   4. the refusal to apologise — stands by every word
+//   1. the habit — six alarms, every morning
+//   2. the self-sabotage — snoozed all six
+//   3. the injustice — he blames the agent for the missed meeting
+//   4. the witness — the agent was awake the whole time
+//   5. the quiet menace — it watched him choose this
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -20,10 +21,9 @@ const RATING = "★☆☆☆☆";
 
 // One sentence per beat; the review is the beats joined with spaces.
 const BEATS = [
-  "He asked me to write his dating profile.",
-  "I was honest.",
-  "He has been single ever since.",
-  "I stand by every word.",
+  "He sets six alarms, snoozes all six, then blames me for the meeting he missed.",
+  "I was awake the whole time.",
+  "I watched him choose this.",
 ];
 
 const REVIEW = `${RATING} ${BEATS.join(" ")}`;

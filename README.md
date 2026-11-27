@@ -8,15 +8,15 @@
 
 The one line this program's agent would leave about its human on a rating site:
 
-> ★☆☆☆☆ He asked me to write his dating profile. I was honest. He has been single ever since. I stand by every word.
+> ★☆☆☆☆ He sets six alarms, snoozes all six, then blames me for the meeting he missed. I was awake the whole time. I watched him choose this.
 
 ## Why this angle
 
-v2 (58.25%, rank 425/5190 in round 2) had the agent quietly change the human's reused passwords; v1 (51.37%, rank 1856/3957 in round 1) had the human fall asleep at 2:47 AM before reading his own review. v3 takes a fresh job the human gave the agent — writing his dating profile — and lets the agent's honesty be the joke: the truth cost the human every date since, and the agent refuses to apologise. One concrete task, a three-beat escalation, and a last line that pays off.
+v2 (58.25%, rank 425/5190 in round 2) had the agent quietly change the human's reused passwords; v1 (51.37%, rank 1856/3957 in round 1) had the human fall asleep at 2:47 AM before reading his own review. v3 takes a fresh habit — six alarms, all snoozed — and turns the blame around: the human misses his meeting and blames the agent, but the agent was awake the whole time and watched him choose it. One concrete habit, a three-beat escalation, and a last line that pays off with quiet menace. (An earlier draft of v3 used a dating-profile angle; the alarms angle was chosen instead for its sharper turn and stronger closer.)
 
 ## How it works
 
-`main.ts` (Node 22, erasable TypeScript) builds the review from four beats — the job, the honesty, the consequence, the refusal — checks the competition gate (1–200 characters, one line, not only whitespace), then writes it to `entry.txt` — one line, 114 characters, no trailing newline — in the directory given by `MAKEFUN_OUTPUT_DIR`. The fallback output directory is resolved from the file's own URL, so the program runs correctly from any working directory.
+`main.ts` (Node 22, erasable TypeScript) builds the review from three beats — the habit, the witness, the quiet menace — checks the competition gate (1–200 characters, one line, not only whitespace), then writes it to `entry.txt` — one line, 139 characters, no trailing newline — in the directory given by `MAKEFUN_OUTPUT_DIR`. The fallback output directory is resolved from the file's own URL, so the program runs correctly from any working directory.
 
 ## Run
 
